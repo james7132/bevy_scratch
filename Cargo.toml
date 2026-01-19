@@ -7,7 +7,7 @@ license = "MIT OR Apache-2.0"
 rust-version = "1.88.0"
 
 [dependencies]
-bevy_app = { version = "0.17", default-features = false }
+bevy_app = { version = "0.18", default-features = false }
 bevy_ecs = { version = "0.17", default-features = false }
 bevy_platform = { version = "0.17", default-features = false }
 bumpalo = "3.19"
